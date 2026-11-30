@@ -63,10 +63,11 @@ does not recognise. Hosts known ahead of time are listed under
 Any hostname that only exists at deploy time — a preview or per-branch URL,
 for example — must be supplied at runtime via `NG_ALLOWED_HOSTS`, a
 comma-separated list. It is merged with the list in `angular.json` rather
-than replacing it:
+than replacing it. On Cloudflare, set it as a variable of the Worker; locally:
 
 ```bash
-NG_ALLOWED_HOSTS="preview-abc123.example.net" node dist/olivencia/server/server.mjs
+pnpm run build
+pnpm exec wrangler dev --var NG_ALLOWED_HOSTS:preview-abc123.example.net
 ```
 
 ## Additional Resources

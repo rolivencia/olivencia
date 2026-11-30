@@ -47,3 +47,6 @@ Thumbs.db
 
 # Generated environment files
 src/environments/
+
+# Cloudflare
+.wrangler/
