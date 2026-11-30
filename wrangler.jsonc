@@ -8,6 +8,8 @@
   "no_bundle": true,
   "find_additional_modules": true,
   "rules": [{ "type": "ESModule", "globs": ["**/*.mjs"] }],
+  // Required by `wrangler preview`, which Workers Builds runs for non-production branches.
+  "previews": {},
   "assets": {
     "directory": "./dist/olivencia/browser",
     "binding": "ASSETS"
