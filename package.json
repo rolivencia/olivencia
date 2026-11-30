@@ -9,7 +9,8 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "serve:ssr:olivencia": "node dist/olivencia/server/server.mjs"
+    "serve:ssr:olivencia": "wrangler dev",
+    "deploy": "wrangler deploy"
   },
   "prettier": {
     "printWidth": 100,
@@ -40,7 +41,6 @@
     "@ng-icons/core": "^32.1.0",
     "@ng-icons/tabler-icons": "^32.4.0",
     "@tailwindcss/postcss": "^4.1.12",
-    "express": "^5.2.0",
     "postcss": "^8.5.18",
     "rxjs": "~7.8.0",
     "tailwindcss": "^4.1.12",
@@ -50,7 +50,6 @@
     "@angular/build": "22.2.0",
     "@angular/cli": "22.2.0",
     "@angular/compiler-cli": "22.2.0",
-    "@types/express": "^5.0.1",
     "@types/jasmine": "~5.1.0",
     "@types/node": "^24.13.3",
     "eslint": "^9.28.0",
@@ -75,6 +74,7 @@
     "stylelint-config-standard": "^38.0.0",
     "stylelint-config-standard-scss": "^15.0.1",
     "tsx": "^4.20.6",
-    "typescript": "~6.0.3"
+    "typescript": "~6.0.3",
+    "wrangler": "^4.169.0"
   }
 }

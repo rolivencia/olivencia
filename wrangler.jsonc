@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "olivencia",
+  "main": "./dist/olivencia/server/server.mjs",
+  "compatibility_date": "2026-11-29",
+  "compatibility_flags": ["nodejs_compat"],
+  // The Angular CLI already bundles the server, so upload its modules as-is.
+  "no_bundle": true,
+  "find_additional_modules": true,
+  "rules": [{ "type": "ESModule", "globs": ["**/*.mjs"] }],
+  "assets": {
+    "directory": "./dist/olivencia/browser",
+    "binding": "ASSETS"
+  }
+}
