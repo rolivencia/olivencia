@@ -15,7 +15,7 @@ import { join } from 'node:path';
 // Constants for generating the environment file
 export type EnvironmentType = 'development' | 'production';
 const environment: EnvironmentType =
-  (process.env['VERCEL_TARGET_ENV'] as EnvironmentType) ?? 'development';
+  (process.env['APP_ENV'] as EnvironmentType) ?? 'development';
 const dirPath = `src/environments`;
 const targetPath = `${dirPath}/environment.ts`;
 
